@@ -1,0 +1,12 @@
+node_modules/
+.pnp
+.pnp.js
+target/
+**/*.rs.bk
+src-tauri/target/
+dist/
+build/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

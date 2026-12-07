@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capabilities for Axolotl Planner","local":true,"windows":["main","launcher"],"permissions":["core:default","core:window:allow-start-dragging","core:window:allow-show","core:window:allow-hide","core:window:allow-set-focus"]}}
